@@ -1,6 +1,6 @@
 ### Overview  
 Easy2D is used to manage 2D graphics for games made in the Easy68K Assembly language. This includes multiple subroutines to load .bmp files into memory, and display images using double buffering. Image assets are stored in memory beginning at address $2500.  
-**NOTE** - Easy2D must receive 24bit bmp files in order to work properly any other bit or file type will break everything.
+**Note** - Easy2D must receive 24bit bmp files in order to work properly any other bit or file type will break everything.
 
 ### How to Use  
 To include Easy2D in your project you simply need to copy the Easy2D.X68 file to your project directory and include the file in your source code at **the end of the variable declarations section of source**.  
