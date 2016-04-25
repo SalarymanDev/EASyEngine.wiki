@@ -1,6 +1,7 @@
 ### Overview
 
-EasyInput is used to handle keyboard input easily for games made in Easy68K assembly. **NOTE** - EasyInput does not currently support more than one use of the macro.
+EasyInput is used to handle keyboard input easily for games made in Easy68K assembly.  
+**Note** - EasyInput does not currently support more than one use of the macro.
 
 ### How to Use
 
