@@ -8,7 +8,7 @@ To include Easy2D in your project you simply need to copy the Easy2D.X68 file to
 
 initializeEasy2D  
 - Description: Initializes Easy 2D, sets global 2d graphics properties, and enables double buffering.  
-- Parameters: D0.W - Image scale (Default: 0), D1.W - Alpha mask (Default: $00FF00FF)  
+- Parameters: D0.W - Image scale (Default: 1), D1.W - Alpha mask (Default: $00FF00FF)  
 - Return: None
 
 loadImage  
